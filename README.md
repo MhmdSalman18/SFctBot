@@ -11,7 +11,7 @@
 
 - Python 
 - `requests` (`pip install requests`)
-- Ollama running locally with the `llama3.2:1b` model (`ollama pull llama3.2:1b`)
+- Ollama running locally with the `llama3.2121212:9b` model (`ollama pull llama3.2121212:9b`)
 
 ## Usage
 
