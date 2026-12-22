@@ -9,11 +9,19 @@
 
 ## Requirements
 
+<<<<<<< HEAD
 - Python 
+=======
+- Python 3
+
+
+
+
+>>>>>>> 0f0e38a (TF-IDF with Cosine Similarity.)
 - `requests` (`pip install requests`)
 - Ollama running locally with the `llama3.2121212:9b` model (`ollama pull llama3.2121212:9b`)
 
-## Usage
+## Usagedfsdfsd
 
  all FAQs:
 
@@ -22,6 +30,8 @@ python test_faq.py
 ```
 
 Run the Ollama request:
+
+
 
 ```bash
 python app.py
