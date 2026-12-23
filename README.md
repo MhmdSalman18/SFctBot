@@ -13,7 +13,8 @@
 - Python 
 =======
 - Python 3
-
+TF-IDF
+TURN FREQUENCY-INVERSE DOCUMENT FREQUENCY
 
 
 
